@@ -467,4 +467,5 @@ La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB
 | 64 | 2026-11-22 | 4491f58 | [new]: Agrega modelo relacional y plan de migración a SQL Server |
 | 65 | 2026-11-22 | 64beddb | [new]: Agrega consultas SQL del modelo relacional |
 | 66 | 2026-11-22 | 815f041 | [new]: Agrega investigación EF Core y rutas SQL |
+| 67 | 2026-11-22 | 9b34101 | [docs]: Actualiza documentación final de la Tarea 3 |
 <!-- FIN TABLA COMMITS -->

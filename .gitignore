@@ -19,3 +19,12 @@ Thumbs.db
 
 # Archivos generados al compilar
 dist/
+
+# Archivos generados por .NET
+**/bin/
+**/obj/
+
+# Archivos locales de Visual Studio
+.vs/
+*.user
+*.suo
