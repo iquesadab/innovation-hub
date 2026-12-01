@@ -1,10 +1,11 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
     <TargetFramework>net10.0</TargetFramework>
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <RootNamespace>servidor_dotnet</RootNamespace>
+    <UserSecretsId>7aea74ec-3700-4f9d-9198-07cca1799fa2</UserSecretsId>
   </PropertyGroup>
 
   <ItemGroup>
