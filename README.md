@@ -470,4 +470,5 @@ La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB
 | 67 | 2026-11-22 | 9b34101 | [docs]: Actualiza documentación final de la Tarea 3 |
 | 68 | 2026-11-29 | db0d7f6 | [new]: Crea estructura del backend ASP.NET Core |
 | 69 | 2026-11-30 | be6b999 | [new]: Crea modelos y propiedades de navegación con EF Core |
+| 70 | 2026-12-02 | dacd547 | [new]: Configura DbContext y relaciones de Innovation Hub, además de modificación de los nombres de dos carpetas para cumplir con la consigna de la entrega final |
 <!-- FIN TABLA COMMITS -->
