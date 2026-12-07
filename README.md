@@ -472,4 +472,5 @@ La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB
 | 69 | 2026-11-30 | be6b999 | [new]: Crea modelos y propiedades de navegación con EF Core |
 | 70 | 2026-12-02 | dacd547 | [new]: Configura DbContext y relaciones de Innovation Hub, además de modificación de los nombres de dos carpetas para cumplir con la consigna de la entrega final |
 | 71 | 2026-12-05 | 240e327 | [new]: Implementa conexión SQL Server y autenticación con JWT |
+| 72 | 2026-12-06 | 16369d6 | [new]: Implementa CRUD de iniciativas con EF Core |
 <!-- FIN TABLA COMMITS -->

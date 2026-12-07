@@ -42,6 +42,7 @@ builder.Services.AddDbContext<InnovationHubContext>(
 // Registrar los servicios.
 builder.Services.AddScoped<AuthServicio>();
 builder.Services.AddScoped<IniciativasServicio>();
+builder.Services.AddScoped<SolicitudesServicio>();
 
 // Permitir las peticiones del cliente React.
 builder.Services.AddCors(opciones =>
