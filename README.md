@@ -474,4 +474,5 @@ La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB
 | 71 | 2026-12-05 | 240e327 | [new]: Implementa conexión SQL Server y autenticación con JWT |
 | 72 | 2026-12-06 | 16369d6 | [new]: Implementa CRUD de iniciativas con EF Core |
 | 73 | 2026-12-06 | 533395d | [new]: Implementa CRUD de solicitudes de participación |
+| 74 | 2026-12-07 | 4307dd4 | [new]: Agrega consultas auxiliares de proyectos |
 <!-- FIN TABLA COMMITS -->
