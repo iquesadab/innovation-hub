@@ -1,0 +1,443 @@
+{
+    "clientName": "Thunder Client",
+    "collectionName": "Innovation Hub - ASP.NET Core",
+    "collectionId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+    "dateExported": "2026-12-09T02:10:40.234Z",
+    "version": "1.4",
+    "folders": [
+        {
+            "_id": "92898596-ab3a-4dae-9f30-30c4a7a226aa",
+            "name": "Autenticación",
+            "containerId": "",
+            "created": "2026-12-09T01:03:21.540Z",
+            "sortNum": 10000
+        },
+        {
+            "_id": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Iniciativas",
+            "containerId": "",
+            "created": "2026-12-09T01:03:35.756Z",
+            "sortNum": 20000
+        },
+        {
+            "_id": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Solicitudes",
+            "containerId": "",
+            "created": "2026-12-09T01:03:45.887Z",
+            "sortNum": 30000
+        },
+        {
+            "_id": "da608531-f0e3-47de-97bf-100dcd3a7ada",
+            "name": "Proyectos",
+            "containerId": "",
+            "created": "2026-12-09T01:03:56.083Z",
+            "sortNum": 40000
+        },
+        {
+            "_id": "9b6b4056-faf3-4a2b-9d91-3aed8b7007e5",
+            "name": "Seguridad",
+            "containerId": "",
+            "created": "2026-12-09T01:04:05.703Z",
+            "sortNum": 50000
+        }
+    ],
+    "requests": [
+        {
+            "_id": "75dbefab-89cc-418e-b164-0545bfa301ad",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "92898596-ab3a-4dae-9f30-30c4a7a226aa",
+            "name": "Iniciar sesión",
+            "url": "http://localhost:5250/api/auth/login",
+            "method": "POST",
+            "sortNum": 10000,
+            "created": "2026-12-09T01:04:56.334Z",
+            "modified": "2026-12-09T01:04:56.336Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"correo\": \"solicitante@ejemplo.com\",",
+                    "    \"contrasena\": \"Prueba123\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "e9e49e7d-0f78-48d8-a407-49a34cbb5ae4",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "92898596-ab3a-4dae-9f30-30c4a7a226aa",
+            "name": "Registrar usuario",
+            "url": "http://localhost:5250/api/auth/register",
+            "method": "POST",
+            "sortNum": 30000,
+            "created": "2026-12-09T01:19:02.261Z",
+            "modified": "2026-12-09T01:19:02.261Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"nombre\": \"Usuario de Prueba\",",
+                    "    \"correo\": \"nuevo@ejemplo.com\",",
+                    "    \"contrasena\": \"Prueba123\",",
+                    "    \"carrera\": \"Ingeniería en Software\",",
+                    "    \"competencias\": [\"JavaScript\", \"React\"],",
+                    "    \"disponibilidad\": \"Tardes\"",
+                    "}"
+                ],
+                "form": []
+            }
+        },
+        {
+            "_id": "8cdfd6d8-abf8-40ea-9381-9669f72feb74",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "92898596-ab3a-4dae-9f30-30c4a7a226aa",
+            "name": "Consultar perfil autenticado",
+            "url": "http://localhost:5250/api/auth/me",
+            "method": "GET",
+            "sortNum": 40000,
+            "created": "2026-12-09T01:19:59.936Z",
+            "modified": "2026-12-09T01:19:59.936Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "181a61d4-61ec-4ea5-868a-2aa07111cdf8",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Listar iniciativas",
+            "url": "http://localhost:5250/api/initiatives",
+            "method": "GET",
+            "sortNum": 50000,
+            "created": "2026-12-09T01:30:39.473Z",
+            "modified": "2026-12-09T01:30:39.473Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "01ef2eaa-737f-494e-aa69-237de9774a98",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Consultar iniciativa",
+            "url": "http://localhost:5250/api/initiatives/2",
+            "method": "GET",
+            "sortNum": 70000,
+            "created": "2026-12-09T01:31:03.257Z",
+            "modified": "2026-12-09T01:31:03.257Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "1bac71e7-42e6-4ce1-96b5-2372a8a651fb",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Publicar iniciativa",
+            "url": "http://localhost:5250/api/initiatives",
+            "method": "POST",
+            "sortNum": 80000,
+            "created": "2026-12-09T01:31:14.587Z",
+            "modified": "2026-12-09T01:31:14.587Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"titulo\": \"Plataforma de reciclaje comunitario\",",
+                    "    \"tipo\": \"reto\",",
+                    "    \"categoria\": \"Medio ambiente\",",
+                    "    \"resumen\": \"Promover el reciclaje mediante una plataforma web.\",",
+                    "    \"descripcion\": \"Desarrollar una plataforma para consultar puntos de reciclaje.\",",
+                    "    \"problema\": \"Falta de información sobre reciclaje.\",",
+                    "    \"beneficiarios\": \"Habitantes de la comunidad.\",",
+                    "    \"competencias\": [\"JavaScript\", \"React\", \"SQL\"],",
+                    "    \"miembrosEstimados\": 5,",
+                    "    \"visibilidad\": \"publica\",",
+                    "    \"etiquetas\": [\"Reciclaje\", \"Sostenibilidad\"]",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "94fdf983-898d-444a-8170-c636a867d6df",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Modificar iniciativa",
+            "url": "http://localhost:5250/api/initiatives/2",
+            "method": "PUT",
+            "sortNum": 90000,
+            "created": "2026-12-09T01:31:25.367Z",
+            "modified": "2026-12-09T01:31:25.367Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"titulo\": \"Plataforma educativa mejorada\",",
+                    "    \"tipo\": \"reto\",",
+                    "    \"categoria\": \"Educación\",",
+                    "    \"resumen\": \"Facilitar el acceso a recursos educativos.\",",
+                    "    \"descripcion\": \"Desarrollar una plataforma web con materiales educativos.\",",
+                    "    \"problema\": \"Acceso limitado a recursos educativos.\",",
+                    "    \"beneficiarios\": \"Estudiantes y docentes.\",",
+                    "    \"competencias\": [\"HTML\", \"CSS\", \"React\"],",
+                    "    \"miembrosEstimados\": 5,",
+                    "    \"visibilidad\": \"publica\",",
+                    "    \"etiquetas\": [\"Educación\", \"Tecnología\"]",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "c74693a3-c9d9-49d3-aab6-3c896105c000",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Archivar iniciativa",
+            "url": "http://localhost:5250/api/initiatives/2",
+            "method": "DELETE",
+            "sortNum": 100000,
+            "created": "2026-12-09T01:31:36.738Z",
+            "modified": "2026-12-09T01:31:36.738Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "705c54fd-4fbe-4ec4-bc55-b7d439b88009",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "01540bd6-e71c-4c7f-be2f-23aead9c9a6d",
+            "name": "Consultar miembros",
+            "url": "http://localhost:5250/api/initiatives/2/miembros",
+            "method": "GET",
+            "sortNum": 110000,
+            "created": "2026-12-09T01:31:46.686Z",
+            "modified": "2026-12-09T01:31:46.686Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODU1MjYsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3NzgzMjYsIm5iZiI6MTc5Njc3ODMyNn0.be4LZWD5L_Sc5L1rezCJGob07rXZgijx6C6_Swpoeoo"
+            }
+        },
+        {
+            "_id": "b3f6efaa-b504-4dc2-99ac-57a037e83448",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Crear solicitud",
+            "url": "http://localhost:5250/api/solicitudes/iniciativas/3",
+            "method": "POST",
+            "sortNum": 120000,
+            "created": "2026-12-09T01:39:00.730Z",
+            "modified": "2026-12-09T01:39:00.731Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"motivo\": \"Me interesa colaborar en el desarrollo de la plataforma.\",",
+                    "    \"experiencia\": \"Tengo conocimientos de programación web.\",",
+                    "    \"disponibilidad\": \"Tardes\",",
+                    "    \"competencias\": [\"JavaScript\", \"React\"]",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1NjUsInN1YiI6IjEiLCJpZCI6IjEiLCJuYW1lIjoiVXN1YXJpbyBkZSBQcnVlYmEiLCJlbWFpbCI6InBydWViYUBlamVtcGxvLmNvbSIsImlhdCI6MTc5Njc4MTM2NSwibmJmIjoxNzk2NzgxMzY1fQ.D_om77jNWG9bT-RWbszMfUS52mMbRtgQTVCpi4qAZgY"
+            }
+        },
+        {
+            "_id": "3b7140f0-d491-4c7c-b573-5ee1963d468b",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Consultar mis solicitudes",
+            "url": "http://localhost:5250/api/solicitudes/mis-solicitudes",
+            "method": "GET",
+            "sortNum": 130000,
+            "created": "2026-12-09T01:40:16.429Z",
+            "modified": "2026-12-09T01:40:16.429Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1NjUsInN1YiI6IjEiLCJpZCI6IjEiLCJuYW1lIjoiVXN1YXJpbyBkZSBQcnVlYmEiLCJlbWFpbCI6InBydWViYUBlamVtcGxvLmNvbSIsImlhdCI6MTc5Njc4MTM2NSwibmJmIjoxNzk2NzgxMzY1fQ.D_om77jNWG9bT-RWbszMfUS52mMbRtgQTVCpi4qAZgY"
+            }
+        },
+        {
+            "_id": "15a0e510-5edd-46db-b9e5-5994ada842ed",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Consultar solicitudes recibidas",
+            "url": "http://localhost:5250/api/solicitudes/iniciativas/2",
+            "method": "GET",
+            "sortNum": 140000,
+            "created": "2026-12-09T01:40:51.308Z",
+            "modified": "2026-12-09T01:40:51.308Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1ODgsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3ODEzODgsIm5iZiI6MTc5Njc4MTM4OH0.d3Nb3C4HupZx6eqyEZaom2KGzZ9f0OSzLAB43oOfgEo"
+            }
+        },
+        {
+            "_id": "e8f25f28-8e40-417a-9411-dd907cd3a6b4",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Modificar solicitud",
+            "url": "http://localhost:5250/api/solicitudes/6",
+            "method": "PUT",
+            "sortNum": 150000,
+            "created": "2026-12-09T01:41:21.900Z",
+            "modified": "2026-12-09T01:41:21.901Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"motivo\": \"Quiero colaborar en el desarrollo del frontend.\",",
+                    "    \"experiencia\": \"Tengo conocimientos de HTML, CSS y React.\",",
+                    "    \"disponibilidad\": \"Fines de semana\",",
+                    "    \"competencias\": [\"HTML\", \"CSS\", \"React\"]",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1NjUsInN1YiI6IjEiLCJpZCI6IjEiLCJuYW1lIjoiVXN1YXJpbyBkZSBQcnVlYmEiLCJlbWFpbCI6InBydWViYUBlamVtcGxvLmNvbSIsImlhdCI6MTc5Njc4MTM2NSwibmJmIjoxNzk2NzgxMzY1fQ.D_om77jNWG9bT-RWbszMfUS52mMbRtgQTVCpi4qAZgY"
+            }
+        },
+        {
+            "_id": "1e256f73-41b3-424a-b396-6de228f34b45",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Cancelar solicitud",
+            "url": "http://localhost:5250/api/solicitudes/1/cancelar",
+            "method": "PATCH",
+            "sortNum": 160000,
+            "created": "2026-12-09T01:41:52.229Z",
+            "modified": "2026-12-09T01:41:52.229Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1NjUsInN1YiI6IjEiLCJpZCI6IjEiLCJuYW1lIjoiVXN1YXJpbyBkZSBQcnVlYmEiLCJlbWFpbCI6InBydWViYUBlamVtcGxvLmNvbSIsImlhdCI6MTc5Njc4MTM2NSwibmJmIjoxNzk2NzgxMzY1fQ.D_om77jNWG9bT-RWbszMfUS52mMbRtgQTVCpi4qAZgY"
+            }
+        },
+        {
+            "_id": "bf2b3aab-8591-4f50-84ed-c55effddf44f",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Aceptar solicitud",
+            "url": "http://localhost:5250/api/solicitudes/6/revisar",
+            "method": "PATCH",
+            "sortNum": 170000,
+            "created": "2026-12-09T01:42:28.690Z",
+            "modified": "2026-12-09T01:42:28.690Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"decision\": \"aceptada\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1ODgsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3ODEzODgsIm5iZiI6MTc5Njc4MTM4OH0.d3Nb3C4HupZx6eqyEZaom2KGzZ9f0OSzLAB43oOfgEo"
+            }
+        },
+        {
+            "_id": "127cf310-356f-4734-8c57-a1bbac19da6e",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "385b39d7-ddbf-49d0-a0fe-043b251f7d68",
+            "name": "Rechazar solicitud",
+            "url": "http://localhost:5250/api/solicitudes/1/revisar",
+            "method": "PATCH",
+            "sortNum": 180000,
+            "created": "2026-12-09T01:43:05.821Z",
+            "modified": "2026-12-09T01:43:05.822Z",
+            "headers": [],
+            "body": {
+                "type": "json",
+                "raw": [
+                    "{",
+                    "    \"decision\": \"rechazada\"",
+                    "}"
+                ],
+                "form": []
+            },
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1ODgsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3ODEzODgsIm5iZiI6MTc5Njc4MTM4OH0.d3Nb3C4HupZx6eqyEZaom2KGzZ9f0OSzLAB43oOfgEo"
+            }
+        },
+        {
+            "_id": "57172010-8307-4d9b-9f58-e68293a02351",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "da608531-f0e3-47de-97bf-100dcd3a7ada",
+            "name": "Listar proyectos",
+            "url": "http://localhost:5250/api/projects",
+            "method": "GET",
+            "sortNum": 190000,
+            "created": "2026-12-09T02:05:28.069Z",
+            "modified": "2026-12-09T02:05:28.069Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1ODgsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3ODEzODgsIm5iZiI6MTc5Njc4MTM4OH0.d3Nb3C4HupZx6eqyEZaom2KGzZ9f0OSzLAB43oOfgEo"
+            }
+        },
+        {
+            "_id": "b4fb89a2-e9d5-4b33-8562-60c40ec824d8",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "da608531-f0e3-47de-97bf-100dcd3a7ada",
+            "name": "Consultar proyecto inexistente",
+            "url": "http://localhost:5250/api/projects/99999",
+            "method": "GET",
+            "sortNum": 200000,
+            "created": "2026-12-09T02:06:21.164Z",
+            "modified": "2026-12-09T02:06:21.164Z",
+            "headers": [],
+            "auth": {
+                "type": "bearer",
+                "bearer": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTY3ODg1ODgsInN1YiI6IjIiLCJpZCI6IjIiLCJuYW1lIjoiVXN1YXJpbyBTb2xpY2l0YW50ZSIsImVtYWlsIjoic29saWNpdGFudGVAZWplbXBsby5jb20iLCJpYXQiOjE3OTY3ODEzODgsIm5iZiI6MTc5Njc4MTM4OH0.d3Nb3C4HupZx6eqyEZaom2KGzZ9f0OSzLAB43oOfgEo"
+            }
+        },
+        {
+            "_id": "76d295a0-13ca-4202-a850-f80fbfce0a9a",
+            "colId": "24fe84fa-475f-4655-b4e2-5d260b3ad05b",
+            "containerId": "9b6b4056-faf3-4a2b-9d91-3aed8b7007e5",
+            "name": "Acceso sin autenticación",
+            "url": "http://localhost:5250/api/initiatives",
+            "method": "GET",
+            "sortNum": 210000,
+            "created": "2026-12-09T02:07:15.432Z",
+            "modified": "2026-12-09T02:07:15.432Z",
+            "headers": []
+        }
+    ],
+    "ref": "-5nswxu_-Ct2HPIOEz8q69_BdFomuN_x1OWhR19i9ldBc5VRSc3Wz9inQjDkv3_oQMbuBCRx2qzgrd7eDy9Hpg"
+}
