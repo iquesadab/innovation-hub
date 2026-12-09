@@ -393,8 +393,352 @@ Se investigaron los siguientes conceptos:
 
 Los scripts de creación de tablas se trabajaron en SQL Server Management Studio.
 
-La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB. La migración a SQL Server se presenta como una propuesta de diseño y documentación.
+Durante la Tarea 3, Innovation Hub continuó funcionando con React, Express y MongoDB. La migración a SQL Server se presentó como una propuesta de diseño que posteriormente se implementó en la entrega final.
 
+## Entrega final — ASP.NET Core y SQL Server
+
+### Descripción
+
+En la entrega final se realizó la migración del servidor desarrollado
+con Node.js y Express hacia ASP.NET Core, utilizando SQL Server como
+base de datos y Entity Framework Core para acceder a la información.
+
+Se mantuvo el cliente desarrollado con React y se conservaron las rutas
+y respuestas del contrato de la API correspondientes a las funcionalidades
+implementadas.
+
+El servidor del Avance 2 se conserva dentro de la carpeta `servidor-js/`
+y el nuevo servidor se encuentra en `servidor-net/`.
+
+### Estructura del repositorio
+
+```text
+innovation-hub/
+├── avance1/              # Prototipo inicial
+├── cliente/              # Aplicación React
+├── servidor-js/          # Servidor Express del Avance 2
+├── servidor-net/         # Nuevo servidor ASP.NET Core
+│   ├── Controllers/      # Controladores de la API
+│   ├── Servicios/        # Reglas y operaciones del sistema
+│   ├── Modelos/          # Entidades de la base de datos
+│   ├── Datos/            # DbContext y configuración de EF Core
+│   ├── Dtos/             # Datos de entrada y salida de la API
+│   ├── sql/              # Scripts de la base de datos
+│   └── Program.cs        # Configuración del servidor
+├── docs/                 # Documentación técnica
+├── pruebas/              # Colecciones de Thunder Client
+├── herramientas/         # Herramientas del proyecto
+├── README.md
+└── .gitignore
+```
+
+### Tecnologías utilizadas
+
+- React y Vite.
+- Bootstrap 5 y CSS.
+- C#.
+- ASP.NET Core Web API.
+- .NET 10.
+- Entity Framework Core.
+- SQL Server.
+- SQL Server Management Studio.
+- JWT.
+- Thunder Client.
+- Git y GitHub.
+
+### Arquitectura utilizada
+
+Se mantiene la arquitectura cliente-servidor, pero se reemplaza
+la tecnología utilizada en el servidor y en la base de datos.
+
+```text
+React (Cliente)
+      |
+      | Peticiones HTTP
+      v
+ASP.NET Core (Controladores)
+      |
+      v
+Servicios
+      |
+      v
+Entity Framework Core
+      |
+      v
+SQL Server
+```
+
+Los controladores reciben las peticiones HTTP y utilizan los servicios
+para realizar las operaciones y validaciones correspondientes.
+
+Los servicios utilizan Entity Framework Core para consultar y modificar
+la información almacenada en SQL Server.
+
+También se utilizan DTO para definir los datos que recibe y devuelve
+la API, evitando enviar directamente las entidades de la base de datos.
+
+### Alcance de la entrega final
+
+De acuerdo con la consigna ajustada, se implementó la autenticación
+y se seleccionaron los siguientes CRUD:
+
+- Categoría A: Iniciativas.
+- Categoría B: Solicitudes de participación.
+
+También se implementaron consultas auxiliares necesarias para React.
+
+### Funcionalidades implementadas
+
+**Autenticación**
+
+- Registro de usuarios.
+- Almacenamiento de contraseñas mediante hash.
+- Inicio de sesión.
+- Generación y validación de tokens JWT.
+- Consulta del perfil autenticado.
+- Protección de rutas.
+
+**Iniciativas**
+
+- Consulta del catálogo.
+- Búsqueda y filtros.
+- Paginación de resultados.
+- Consulta del detalle.
+- Publicación de iniciativas.
+- Modificación de iniciativas propias.
+- Archivado de iniciativas.
+- Consulta de integrantes.
+- Validación de permisos y visibilidad.
+
+**Solicitudes de participación**
+
+- Creación de solicitudes.
+- Consulta de solicitudes enviadas.
+- Consulta de solicitudes recibidas.
+- Modificación de solicitudes pendientes.
+- Cancelación de solicitudes.
+- Aceptación y rechazo de solicitudes.
+- Incorporación de integrantes al aceptar una solicitud.
+
+**Proyectos**
+
+- Consulta del listado de proyectos del usuario.
+- Consulta del detalle de un proyecto.
+
+No se implementó el CRUD completo de proyectos, usuarios o equipos,
+ni la integración con GitHub en el nuevo servidor, debido al alcance
+establecido para esta entrega.
+
+### Base de datos SQL Server
+
+Se implementó el modelo relacional diseñado en la Tarea 3,
+compuesto por las siguientes 12 tablas:
+
+- Usuarios.
+- Competencias.
+- UsuarioCompetencias.
+- Iniciativas.
+- IniciativaCompetencias.
+- IniciativaMiembros.
+- Solicitudes.
+- SolicitudCompetencias.
+- Proyectos.
+- ProyectoMiembros.
+- Etiquetas.
+- IniciativaEtiquetas.
+
+Cada tabla cuenta con su entidad correspondiente en el servidor
+y su DbSet dentro de InnovationHubContext.
+
+Se utilizaron llaves primarias, llaves foráneas, restricciones,
+índices y propiedades de navegación para representar las relaciones.
+
+Las competencias se cargan mediante el script de datos de prueba.
+
+### Instalación y ejecución de la entrega final
+
+#### 1. Requisitos
+
+- SDK de .NET 10.
+- SQL Server.
+- SQL Server Management Studio.
+- Node.js y npm.
+- Visual Studio Code.
+
+#### 2. Crear la base de datos
+
+Abrir SQL Server Management Studio y ejecutar los siguientes
+scripts en el orden indicado:
+
+1. `servidor-net/sql/01_crear_base_datos.sql`
+2. `servidor-net/sql/02_datos_prueba.sql`
+
+El primer script crea la base de datos InnovationHub, sus tablas,
+relaciones y restricciones.
+
+El segundo script agrega los datos necesarios para realizar pruebas.
+
+Los scripts están preparados para ejecutarse sobre una base de datos
+nueva.
+
+#### 3. Configurar el servidor ASP.NET Core
+
+Abrir una terminal dentro de la carpeta `servidor-net/` y ejecutar:
+
+```bash
+dotnet restore
+```
+
+Configurar la conexión con SQL Server utilizando User Secrets.
+
+```powershell
+dotnet user-secrets set "ConnectionStrings:InnovationHub" "Server=localhost\SQLEXPRESS;Database=InnovationHub;Trusted_Connection=True;TrustServerCertificate=True;"
+```
+
+El nombre del servidor debe ajustarse según la instancia de SQL Server
+instalada en cada equipo.
+
+Generar y configurar una clave para los tokens JWT desde PowerShell:
+
+```powershell
+$clave = [guid]::NewGuid().ToString("N") + [guid]::NewGuid().ToString("N")
+dotnet user-secrets set "Jwt:Clave" $clave
+```
+
+La cadena de conexión y la clave JWT no se incluyen en el repositorio.
+
+#### 4. Ejecutar el servidor
+
+Desde la carpeta `servidor-net/`, ejecutar:
+
+```bash
+dotnet build
+dotnet run
+```
+
+La dirección utilizada durante el desarrollo es:
+
+`http://localhost:5250`
+
+#### 5. Configurar el cliente React
+
+Abrir una terminal dentro de la carpeta `cliente/` y ejecutar:
+
+```bash
+npm install
+```
+
+Crear o modificar el archivo `.env` de la carpeta `cliente/`
+con la siguiente variable:
+
+```env
+VITE_API_URL=http://localhost:5250
+```
+
+Esta configuración permite utilizar el nuevo servidor sin cambiar
+las rutas de la API utilizadas por React.
+
+#### 6. Ejecutar React
+
+Desde la carpeta `cliente/`, ejecutar:
+
+```bash
+npm run dev
+```
+
+Abrir en el navegador:
+
+`http://localhost:5173`
+
+El servidor ASP.NET Core y el cliente React deben estar ejecutándose
+al mismo tiempo.
+
+### Usuarios de prueba
+
+El script de datos de prueba incluye los siguientes usuarios:
+
+| Nombre | Correo | Contraseña de prueba |
+|---|---|---|
+| Ana Rodríguez | ana@ejemplo.com | Prueba123 |
+| Carlos Mora | carlos@ejemplo.com | Prueba123 |
+| Laura Vargas | laura@ejemplo.com | Prueba123 |
+
+Estas cuentas contienen datos ficticios utilizados únicamente
+para realizar pruebas del sistema.
+
+### Seguridad y validaciones
+
+Para proteger la información se implementaron las siguientes medidas:
+
+- Contraseñas almacenadas mediante hash.
+- Autenticación mediante JWT.
+- Tokens con tiempo de expiración.
+- Rutas protegidas mediante autorización.
+- Validación de datos antes de guardar la información.
+- Verificación de permisos según el propietario del recurso.
+- Configuración de CORS para permitir la comunicación con React.
+- Uso de User Secrets para proteger las configuraciones privadas.
+- Respuestas de error con una estructura uniforme.
+
+### Pruebas de la API
+
+Se utilizó Thunder Client para comprobar el funcionamiento
+del servidor ASP.NET Core.
+
+La colección se encuentra en:
+
+`pruebas/thunder-collection-innovation-hub-net.json`
+
+Las peticiones se organizaron en cinco carpetas:
+
+- Autenticación.
+- Iniciativas.
+- Solicitudes.
+- Proyectos.
+- Seguridad.
+
+Para ejecutar las pruebas:
+
+1. Importar la colección en Thunder Client.
+2. Verificar que el servidor ASP.NET Core esté ejecutándose.
+3. Iniciar sesión con los usuarios de prueba.
+4. Crear un entorno en Thunder Client con las variables
+   `tokenUsuario1` y `tokenUsuario2`.
+5. Asignar a cada variable el token obtenido al iniciar sesión.
+6. Ajustar los identificadores de las iniciativas y solicitudes
+   según los registros existentes.
+7. Ejecutar las peticiones correspondientes.
+
+Los tokens no se incluyen en el archivo exportado porque son
+temporales y deben generarse al iniciar sesión.
+
+Las peticiones de la colección utilizan como referencia los datos
+empleados durante el desarrollo. Los correos y los identificadores
+deben ajustarse si se utiliza una base de datos nueva.
+
+También se realizaron pruebas desde React para verificar la
+comunicación con el nuevo servidor y el funcionamiento de las
+funcionalidades seleccionadas.
+
+### Decisiones de implementación
+
+Se utilizó Entity Framework Core para facilitar la comunicación
+entre ASP.NET Core y SQL Server.
+
+Las consultas utilizan operaciones asíncronas y DTO para obtener
+la información necesaria. En el catálogo de iniciativas se aplican
+los filtros y la paginación antes de obtener los resultados.
+
+Para las iniciativas se decidió utilizar el archivado en lugar
+de la eliminación física, con el fin de conservar la información
+relacionada.
+
+Las solicitudes también conservan su historial mediante los estados
+pendiente, aceptada, rechazada y cancelada.
+
+Se mantuvo el servidor anterior dentro del repositorio para conservar
+el trabajo realizado durante el Avance 2 y permitir la comparación
+entre ambas implementaciones.
 
 ### Resumen de commits
 
@@ -477,4 +821,5 @@ La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB
 | 74 | 2026-12-07 | 4307dd4 | [new]: Agrega consultas auxiliares de proyectos |
 | 75 | 2026-12-08 | 16c6406 | [config]: Integra React con el servidor ASP.NET Core |
 | 76 | 2026-12-08 | 64888f6 | [fix]: Completa entidades y relaciones del modelo relacional |
+| 77 | 2026-12-08 | c736f76 | [test]: Agrega pruebas del API ASP.NET Core |
 <!-- FIN TABLA COMMITS -->
