@@ -475,4 +475,5 @@ La aplicación Innovation Hub continúa funcionando con React, Express y MongoDB
 | 72 | 2026-12-06 | 16369d6 | [new]: Implementa CRUD de iniciativas con EF Core |
 | 73 | 2026-12-06 | 533395d | [new]: Implementa CRUD de solicitudes de participación |
 | 74 | 2026-12-07 | 4307dd4 | [new]: Agrega consultas auxiliares de proyectos |
+| 75 | 2026-12-08 | 16c6406 | [config]: Integra React con el servidor ASP.NET Core |
 <!-- FIN TABLA COMMITS -->
