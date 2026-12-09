@@ -823,4 +823,5 @@ entre ambas implementaciones.
 | 76 | 2026-12-08 | 64888f6 | [fix]: Completa entidades y relaciones del modelo relacional |
 | 77 | 2026-12-08 | c736f76 | [test]: Agrega pruebas del API ASP.NET Core |
 | 78 | 2026-12-08 | bc9bed3 | [docs]: Actualiza README con la entrega final |
+| 79 | 2026-12-09 | c017686 | [docs]: Agrega respuestas de la entrega final |
 <!-- FIN TABLA COMMITS -->
