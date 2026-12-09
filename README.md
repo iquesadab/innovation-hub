@@ -822,4 +822,5 @@ entre ambas implementaciones.
 | 75 | 2026-12-08 | 16c6406 | [config]: Integra React con el servidor ASP.NET Core |
 | 76 | 2026-12-08 | 64888f6 | [fix]: Completa entidades y relaciones del modelo relacional |
 | 77 | 2026-12-08 | c736f76 | [test]: Agrega pruebas del API ASP.NET Core |
+| 78 | 2026-12-08 | bc9bed3 | [docs]: Actualiza README con la entrega final |
 <!-- FIN TABLA COMMITS -->
